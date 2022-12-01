@@ -45,5 +45,14 @@ https://www.businessofapps.com/data/apple-statistics/
 ***
 
 Maar goed, nadat ik er achter kwam dat er geen live dataset zijn moest ik opzoek naar een bruikbare statische dataset en het werd 
-    [Deze site](https://www.businessofapps.com/data/apple-statistics/)
+    [Deze site](https://www.businessofapps.com/data/apple-statistics/).
 Hier was zo veel info op te vinden dat het lastig werd wat ik moest kiezen...
+***
+
+## Dataset in bruikbare vorm
+
+In het begin was ik een beetje zoekende naar een manier om mijn excel bestandje werkende te maken. Ik heb het waarschijnlijk en ongetwijfeld op een van de meest moeilijke manieren gedaan, maar goed... 
+
+Ik heb dus alles eerst in excel gezet en daarna heb ik een site gevonden die het dan covert naar een .json file
+
+    [Deze sit is niet het beste wat er bestaat, maar het werkt:)](https://www.convertcsv.com/csv-to-json.htm)

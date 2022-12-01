@@ -2,10 +2,12 @@
 
 **Deze week hebben we kennis gemaakt met de library van D3. We kregen daarbij de basics uitgelegd over het gebruik van D3 en hoe je kan zien waar het foutloop in je code.**
 
+***
 
+# D3
+D3 vind ik heel erg lijken op css. Ik vind dit sneller te begrijpen, dan het opschonen van data. Deze library is makkelijk werkbaar en er valt ook een hoopt de vinden op het internet als je vast loopt. 
 
-
-
+Nu gaan we dus echt aan de slag met het bouwen van onze visualisatie 
 
 
 

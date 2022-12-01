@@ -64,5 +64,5 @@ Ik heb dus alles eerst in excel gezet en daarna heb ik een site gevonden die het
 De eerste gast deze track was Cas Obdamn. Cas is data engineer bij DEPT en legt wat voor werk hij doet.
 
 
-    [Lees meer](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Cas-Obdamn)
+[Lees meer](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Cas-Obdamn)
 

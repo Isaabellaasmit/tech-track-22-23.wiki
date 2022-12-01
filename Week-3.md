@@ -7,7 +7,10 @@
 # D3
 D3 vind ik heel erg lijken op css. Ik vind dit sneller te begrijpen, dan het opschonen van data. Deze library is makkelijk werkbaar en er valt ook een hoopt de vinden op het internet als je vast loopt. 
 
-Nu gaan we dus echt aan de slag met het bouwen van onze visualisatie 
+Nu gaan we dus echt aan de slag met het bouwen van onze visualisatie en kwamen er een aantal belangrijke onderdelen van d3 aanbod:
+
+***
+
 
 
 

@@ -45,7 +45,7 @@ We hebben geoefend met het structuren van data in codepen. Hier zijn de codepens
 * [Namen in hoofdletters](https://codepen.io/Isabella_smit/pen/bGKGLKQ)
 * [Objecten teruggeven](https://codepen.io/Isabella_smit/pen/VwdLpZG)
 * [Het weglaten van data](https://codepen.io/Isabella_smit/pen/GRGJOYY)
-* [Oefenen met lange arrays](https://codepen.io/Isabella_smit/pen/ZERGrpM
+* [Oefenen met lange arrays](https://codepen.io/Isabella_smit/pen/ZERGrpM)
 
 
 ## Oefenen met SVG (schrijven)

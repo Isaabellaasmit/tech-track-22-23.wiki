@@ -56,3 +56,17 @@ In het begin was ik een beetje zoekende naar een manier om mijn excel bestandje 
 Ik heb dus alles eerst in excel gezet en daarna heb ik een site gevonden die het dan covert naar een .json file
 
 [Deze site is niet het beste wat er bestaat, maar het werkt :)](https://www.convertcsv.com/csv-to-json.htm)
+***
+
+
+# Gast college
+
+De eerste gast deze track was Cas Obdamn. Cas is data engineer bij DEPT en legt wat voor werk hij doet.
+
+
+Zeker als je werkt met grote datasets, moet je geen aannames hebben, maar je moet de data gaan ontdekken.
+
+## Trends
+* Automatiseren; wat vroeger allemaal handmatig werd gedaan, wordt nu veel gedaan door machines
+* Wetgeving; er zit meer wet en regelgeving op het gebied van persoonsgegevens in de EU
+

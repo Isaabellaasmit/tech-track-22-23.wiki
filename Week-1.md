@@ -2,7 +2,7 @@
 
 ***
 In de eerste week kregen we de introductie over de Tech Track, de docenten en onder andere wat we voor de kiezen krijgen de aankomende weken. 
-
+***
 
 
 We zijn dus voor begonnen met verschillende oefening om grote datasets leesbaar te maken en om er mee te kunnen werken in JavaScript.
@@ -10,7 +10,7 @@ We zijn dus voor begonnen met verschillende oefening om grote datasets leesbaar 
 
 # Belangrijke onderdelen
 
-****Dit zijn een paar belangrijke onderdelen die aan bod kwamen in de eerste week om te oefenen met het opschonen van data:
+**Dit zijn een paar belangrijke onderdelen die aan bod kwamen in de eerste week om te oefenen met het opschonen van data:**
 
 
 Het ophalen van API door het fetch'en van een link die in dit geval leidt naar een online Google Sheets.
@@ -28,6 +28,7 @@ Het gebruik maken van     parseInt om cijfers in een string om te zetten naar ee
 
     parseInt(item["Op een schaal van 1 tot 10, hoeveel zin heb je in de Tech Track?"], 10)
 
+***
 
 Zo zijn er nog veel meer onderdelen die belangrijk zijn, maar met dit kleine gedeelde van alles hebben we geoefend met codepen en de freecodecamps.
 

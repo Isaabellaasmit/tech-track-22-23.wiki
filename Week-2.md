@@ -61,7 +61,7 @@ Ik heb dus alles eerst in excel gezet en daarna heb ik een site gevonden die het
 
 # Gast college
 
-De eerste gast deze track was Cas Obdamn. Cas is data engineer bij DEPT en legt wat voor werk hij doet.
+De eerste gast deze track was Cas Obdamn. Cas is data engineer bij DEPT en legt wat voor werk hij doet en waar hij mee werkt.
 
 
 [Lees meer](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Cas-Obdamn)

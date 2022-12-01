@@ -55,4 +55,4 @@ In het begin was ik een beetje zoekende naar een manier om mijn excel bestandje 
 
 Ik heb dus alles eerst in excel gezet en daarna heb ik een site gevonden die het dan covert naar een .json file
 
-    [Deze sit is niet het beste wat er bestaat, maar het werkt:)](https://www.convertcsv.com/csv-to-json.htm)
+[Deze sit is niet het beste wat er bestaat, maar het werkt:)](https://www.convertcsv.com/csv-to-json.htm)

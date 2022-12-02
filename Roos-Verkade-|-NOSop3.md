@@ -1,0 +1,2 @@
+# Gast collega
+De laatse gast was Roos Verkade. Zij werkt bij NOSop3 en maakt voor de jeugd/jong volwassenen interactieve content om jongeren te informeren door middel van data visualisatie op een speelse manier

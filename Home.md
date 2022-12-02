@@ -4,7 +4,7 @@
 
 * [GIT](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [NODE.JS](https://nodejs.org/en/download/)
-* [NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
+* [NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 
 **Als dat gelukt is dan doe je het volgende:**
  Kopieer mijn GutHub links en clone het in de terminal

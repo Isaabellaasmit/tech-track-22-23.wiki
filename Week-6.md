@@ -78,3 +78,26 @@ Dus ik wilde uploaden een dag van tevoren en kan Vercel mijn data niet meer leze
 ## Layout
 
 Ik had eerst een lichte layout, maar uiteindelijk vond ik het toch niet mooi en heb ik alles omgegooid naar donker en komt de paarse kleur mooier naar voren.
+
+***
+
+# Resultaat
+
+Ik ben nog best trots op wat het is geworden. Natuurlijk kan altijd beter, maar goed... Ik had echt geen tijd meer om verder te gaan, helaas.
+
+<img width="1440" alt="Schermafbeelding 2022-12-02 om 11 03 17" src="https://user-images.githubusercontent.com/94471118/205268036-7c962516-a456-42b8-bade-a823ddd18ee0.png">
+
+Je komt op een pagina met een laptop. Ik vond het wel lachen om de zeggen "have you tried turning it off and on again", omdat dat 9 van de 10 keer wordt gezegd als je mac het niet meer doet, dus ook niet in mijn visualisatie. 
+
+Dan doe je natuurlijk de laptop aan met de "on" button.
+
+<img width="1439" alt="Schermafbeelding 2022-12-02 om 11 03 58" src="https://user-images.githubusercontent.com/94471118/205268377-19cf908c-44a9-4097-84d0-8885322834b0.png">
+
+Dan krijg je een 'pagina' te zien op de laptop waar de eerste chart kunt vinden over hoeveel items Apple heeft verkocht in de laatste jaren.
+
+Daarna scroll je naar beneden:
+
+<img width="1416" alt="Schermafbeelding 2022-12-02 om 11 03 40" src="https://user-images.githubusercontent.com/94471118/205268585-baaba9f1-3800-4908-abbb-919e0d0fd9c9.png">
+
+Daar krijg je nog een chart te zien met een kaart over voor hoeveel geld elk land/werelddeel besteed aan Apple producten.
+

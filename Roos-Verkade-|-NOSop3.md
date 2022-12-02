@@ -37,19 +37,3 @@ Het belangrijk dat je weet voor welke doelgroep je gaat designen. Voor de ene do
 
 
 
-Interactive: 
-manier om het nieuws wat duidelijker te laten zien doormiddel van interactie vormen Cijfers:
-gen z 8 seconden heb je nodig om iemands aandacht te pakken
-millenials 12 sec
-gemiddelde leestijd 3-3.5 min desktop/mobiel 40%/60%
-**Doelgroep: **
-
-Wat speelt er af in de doelgroep
-Is er al kennis? moet je vanaf het begin starten of verder?
-Wat wil je eigenlijk vertellen?
-
-Wat is je centrale vraag?
-Wat wil je dat de kijker weet wanneer die klaar is.
-hoe specifieker hoe makkelijker het je voor jezelf maakt.
-geen lange vragen
-Begin, klein, kader het af en less is more

@@ -49,7 +49,9 @@ Je maakt voor je assen en schalen een variable aan en kan je die in je code herg
 Met ticks geef je aan hoeveel waardes je wil laten zien op een as
 ***
 # Gastcollege
+De 2e gast is Wimer Hazenberg van Clarify. Bij Clarfy zijn ze vooral bezig met Information Design. Wimer kon goed vertellen hoe hij zijn project met collega's heeft aangepakt. 
 
+[Lees meer](
 
 ***
 # Conclusie

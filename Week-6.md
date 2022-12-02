@@ -48,5 +48,33 @@ Het probleem zat dus niet bij de buttons, maar bij de functie. Ik moet anders be
 
 Het is gelukt opgelost door het gebruik maken van een simpele d3.select.
 
+***
 
+## Multifunctionele buttons
 
+Het lukte helaas niet om de buttons in dezelfde functie te zetten. Ik heb ook geen hulp hiervoor gevraagd, want het werkt wel. Alleen de cote voor de button is nu niet zo netjes... De ene buttons wordt aangeroepen met het gebruik van d3 en de andere met standaard JanaScript. Het kan dus beter, maar het werkt en als ik tijd over heb dan wil ik het nog fixen.
+
+ 
+<img width="650" alt="Schermafbeelding 2022-12-02 om 10 52 30" src="https://user-images.githubusercontent.com/94471118/205265563-807492b7-89f0-4327-ad5a-1b25918fef7e.png">
+
+***
+
+## .map AGAIN
+
+De eerste keer toen in de error kreeg kon robbert het gelukkig voor me oplossen. De 2e keer was wat lastiger, maar met lieve mensen om me heen kreeg ik de gouden tip om een 2e JavaScript file aan maken en daar mijn 2e chart in de zeggen. Het werkte gelukkig voor mij en de error was opgelost.
+
+***
+
+## Uploaden met Vercel
+
+Ik dacht "oh easy, even inloggen en gaan", maar gelukkig was Vincent er (2 keer zelf) om mij even te helpen met het werkend maken van de deployment. 
+
+De eerste keer kon Vercel mijn data niet lezen, omdat ik mijn .json files niet in de public map had staan. Ik ging helemaal met een goed gevoel naar huis woensdag, want alles was gefixt voor het uploaden. "Kan niet meer fout gaan dacht ik".
+
+Dus ik wilde uploaden een dag van tevoren en kan Vercel mijn data niet meer lezen. Heel erg naar. Gelukkig had Vincent weer even tijd en kon mij vertellen dat ik stupid was en dat ik bij het importeren niet ../public/ ervoor moet zetten. Vite ziet de map niet en kon daardoor mijn code niet lezen.
+
+***
+
+## Layout
+
+Ik had eerst een lichte layout, maar uiteindelijk vond ik het toch niet mooi en heb ik alles omgegooid naar donker en komt de paarse kleur mooier naar voren.

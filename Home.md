@@ -28,4 +28,4 @@ Ik gebruik voor het deployen [Vercel](www.vercel.com). Je kan Vercel koppelen aa
 
 ## License
 
-[MIT[(https://github.com/Isaabellaasmit/tech-track-22-23/wiki/MIT)
+[MIT](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/MIT)

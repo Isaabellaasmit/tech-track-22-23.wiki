@@ -41,13 +41,15 @@ Je maakt voor je assen en schalen een variable aan en kan je die in je code herg
       const axisLeft = d3.axisLeft(yScale)
                        .tickFormat((d) => d)
                        .ticks(10)
-                     
   
       const axisBottom = d3.axisBottom(xScale)
                            .tickFormat((d) => d)
                            .ticks(10) 
 
 Met ticks geef je aan hoeveel waardes je wil laten zien op een as
+***
+# Gastcollege
+
 
 ***
 # Conclusie

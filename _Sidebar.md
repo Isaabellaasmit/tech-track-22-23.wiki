@@ -12,10 +12,10 @@
 - [Roos Verkade](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Roos-Verkade-%7C-NOSop3)
 ***
 
-- [Notities]()
+- [Reflectie]()
 ***
 
-- [Reflectie]()
+- [Notities](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Extra-notes)
 ***
 
 - [Bronnen](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Bronnen)

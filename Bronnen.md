@@ -1,4 +1,4 @@
-# Niet alle maar misschien 1/3 deel van mijn bronnen:
+# Niet alle bronnen, maar wel een deel:
 
 ## Vooral heel veel gehad aan de codepennen:
 * https://codepen.io/shooft/pen/eYRdEPm
@@ -21,6 +21,8 @@
 
 ## De legendary site natuurlijk
 * https://www.sinds1971.nl/css3hooft/index.html
+
+***
 
 ## Overige bronnen
 * https://www.freecodecamp.org/learn/data-visualization/data-visualization-with-d3/use-the-d3-max-and-d3-min-functions-to-find-minimum-and-maximum-values-in-a-dataset

@@ -51,7 +51,7 @@ Met ticks geef je aan hoeveel waardes je wil laten zien op een as
 # Gastcollege
 De 2e gast is Wimer Hazenberg van Clarify. Bij Clarfy zijn ze vooral bezig met Information Design. Wimer kon goed vertellen hoe hij zijn project met collega's heeft aangepakt. 
 
-[Lees meer](
+[Lees meer](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Wimer-Hazenberg-%7C-Clarify)
 
 ***
 # Conclusie

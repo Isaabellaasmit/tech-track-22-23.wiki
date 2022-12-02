@@ -28,13 +28,13 @@ reduce = Hoeveelheden meten. meet de hoeveelheid waardes. Array kan je reduce ge
 
 
 RETURN —> teruggeven aan… functie. en je kan opslaan naar een nieuwe functie
-
+***
 
 ## namen hoofdletters geven:
 
     nieuwe array aanmaken (const)
     - item.charAt(0) = item terug zetten naar een bepaalde index
-
+***
 
 ## Opdracht 1.2.3
 Met een map ga je over de onderdelen/arrays om onderdelen eruit te halen
@@ -43,7 +43,7 @@ Met een map ga je over de onderdelen/arrays om onderdelen eruit te halen
 
    objecten returnen {
    (object)id: [item.id](http://item.id/) parseInt([item.id](http://item.id/))
-
+***
 ## data normaliseren
 
     string to boolean = boolean.item. …
@@ -56,8 +56,6 @@ Met een map ga je over de onderdelen/arrays om onderdelen eruit te halen
 
 
 
-
-
     color.trim >> .trim om de spaties eruit te krijgen 
 
 config
@@ -65,7 +63,7 @@ config
 op internet (stack overflow) op zoek naar oplossingen voor .reduce
 
 ***
-##D3
+## D3
 
 Data driven documents 
 

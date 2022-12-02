@@ -8,6 +8,7 @@
 ## Gastcolleges
 - [Cas Obdamn](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Cas-Obdamn-%7C-DEPT)
 - [Wimer Hazenberg](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Wimer-Hazenberg-%7C-Clarify)
+- [Roos Verkade](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Roos-Verkade-%7C-NOSop3)
 ***
 
 ## Bronnen

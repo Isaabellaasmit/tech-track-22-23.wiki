@@ -26,7 +26,7 @@ Het werd erg onoverzichtelijk en het selecteren van die code duurde al veeeelste
 <img width="834" alt="Schermafbeelding 2022-12-02 om 03 15 14" src="https://user-images.githubusercontent.com/94471118/205199479-9ac65011-177e-4722-923a-ee608f1ff0c1.png">
 ***
 
-# Gast collega
-De laatse gast was Roos Verkade. Zij werkt bij NOSop3 en maakt voor de jeugd/jong volwassenen interactieve content om jongeren te informeren door middel van data visualisatie op een speelse manier
+# Gast college
+De laatste gast was Roos Verkade. Zij werkt bij NOSop3 en maakt voor de jeugd/jong volwassenen interactieve content om jongeren te informeren door middel van data visualisatie op een speelse manier
 
 [lees meer](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Roos-Verkade-%7C-NOSop3)

@@ -29,4 +29,4 @@ Het werd erg onoverzichtelijk en het selecteren van die code duurde al veeeelste
 # Gast collega
 De laatse gast was Roos Verkade. Zij werkt bij NOSop3 en maakt voor de jeugd/jong volwassenen interactieve content om jongeren te informeren door middel van data visualisatie op een speelse manier
 
-[lees meer](
+[lees meer](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Roos-Verkade-%7C-NOSop3)

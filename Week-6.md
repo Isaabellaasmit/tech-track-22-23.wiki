@@ -101,3 +101,9 @@ Daarna scroll je naar beneden:
 
 Daar krijg je nog een chart te zien met een kaart over voor hoeveel geld elk land/werelddeel besteed aan Apple producten.
 
+***
+
+Gezien de opmaak had ik achteraf beter de kaart en de chart kunnen omdraaien, maarja dit is het voor nu.
+
+***
+

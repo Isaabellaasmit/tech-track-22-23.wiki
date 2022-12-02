@@ -19,9 +19,35 @@ Met d3.select (+ d3.selectAll) zorg je ervoor dat je juiste elementen selecteert
     
     const svg = d3.select("svg")
 
+### Chart visueel updaten:
 
+Met .join zorg je ervoor dat je in je svg-element in je html iets kan toevoegen of eventueel kan herschrijven.
 
+    .join("text")
 
+### Assen en schalen:
+
+Je maakt voor je assen en schalen een variable aan en kan je die in je code hergebruiken, zodat je data de juiste geschaalde afmetingen heeft.
+
+      const  xScale = d3.scaleBand()
+                    .domain(dataItems.map((d) =>d.year))
+                    .range([0, chartWidth])
+                    .padding(0.4)
+
+      const yScale = d3.scaleLinear()
+                       .range([chartHeight, 0])
+                       .domain([0, d3.max(dataItems, (d) => d.sales)])
+
+      const axisLeft = d3.axisLeft(yScale)
+                       .tickFormat((d) => d)
+                       .ticks(10)
+                     
+  
+      const axisBottom = d3.axisBottom(xScale)
+                           .tickFormat((d) => d)
+                           .ticks(10) 
+
+Met ticks geef je aan hoeveel waardes je wil laten zien op een as
 
 ***
 # Conclusie

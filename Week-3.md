@@ -16,7 +16,7 @@ Nu gaan we dus echt aan de slag met het bouwen van onze visualisatie en kwamen e
 Selecteren:
 
 Met d3.select (+ d3.selectAll) zorg je ervoor dat je juiste elementen selecteert om met d3 je chars te gaan bouwen
-    const svg = d3.select("svg")
+     const svg = d3.select("svg")
 
 
 

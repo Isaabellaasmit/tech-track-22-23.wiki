@@ -6,3 +6,7 @@
 
 ## Gastcolleges
 - [Cas Obdamn](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Cas-Obdamn-%7C-DEPT)
+***
+
+## Bronnen
+- [Bronnenlijst](https://github.com/Isaabellaasmit/tech-track-22-23/wiki/Bronnen)
